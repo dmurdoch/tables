@@ -262,7 +262,7 @@ of strings is specified they will be recycled across the columns of the table.
 strings will be recycled across the row label columns.
 - `tabular`: The environment to use in \LaTeX.  Alternatives to `"tabular"` such as
 `"longtable"` can be used here.  Those often also need 
-modifications within the table; the `Literal()` (section \ref{sec:Literal`) function may be
+modifications within the table; the `Literal()` (section \ref{sec:Literal`}) function may be
 helpful.
 - `toprule, midrule, bottomrule`: The \LaTeX\ macros to draw the top, middle and bottom lines
 in the table.  By default these are all \verb!"\\hline"!.
