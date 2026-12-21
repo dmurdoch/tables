@@ -266,13 +266,13 @@ toTinytable(tab, theme = "striped") %>%
   style_tt(i = 5:6, j = 3:4, background = "black", color = "orange")
 ```
 
-| Row Label | Statistics |          |          |
-|-----------|------------|----------|----------|
-|           |            | X        |          |
-| Group     | N          | Mean     | Std Dev  |
-| a         | 20         | -30.9    | 88.6     |
-| b         | 33         | 4.2      | 130.8    |
-| Subgroup  | Subgroup   | Subgroup | Subgroup |
-| c         | 21         | 37.8     | 97.4     |
-| d         | 28         | 15.3     | 107.5    |
-| e         | 23         | -1.4     | 67.1     |
+| Row Label | Statistics |       |         |
+|-----------|------------|-------|---------|
+|           |            | X     |         |
+| Group     | N          | Mean  | Std Dev |
+| a         | 20         | -30.9 | 88.6    |
+| b         | 33         | 4.2   | 130.8   |
+| Subgroup  |            |       |         |
+| c         | 21         | 37.8  | 97.4    |
+| d         | 28         | 15.3  | 107.5   |
+| e         | 23         | -1.4  | 67.1    |

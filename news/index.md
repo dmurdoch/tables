@@ -1,6 +1,12 @@
 # Changelog
 
+## tables 0.9.36
+
+- Fixed typo in `knitrTables` vignette.
+
 ## tables 0.9.35
+
+CRAN release: 2026-06-04
 
 - The vignettes no longer use the LaTeX tabu package.
 
@@ -75,7 +81,7 @@ CRAN release: 2023-05-02
   [`HTMLfootnotes()`](https://dmurdoch.github.io/tables/reference/HTMLfootnotes.md)
   function.
 - Add method for
-  [`formatters::matrix_form`](https://insightsengineering.github.io/formatters/latest-tag/reference/matrix_form.html).
+  [`formatters::matrix_form`](https://pharmaverse.github.io/formatters/latest-tag/reference/matrix_form.html).
 
 ## tables 0.9.10
 

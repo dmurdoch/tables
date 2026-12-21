@@ -45,17 +45,25 @@ if (requireNamespace("tinytable")) {
   tab
 
 }
-#> +------------+-----+-------+-------+-------+-------+
-#> |                  | Sepal.Length  | Sepal.Width   |
-#> +------------+-----+-------+-------+-------+-------+
-#> | Species    | n   | mean  | sd    | mean  | sd    |
-#> +============+=====+=======+=======+=======+=======+
-#> | setosa     | 50  | 5.01  | 0.35  | 3.43  | 0.38  |
-#> +------------+-----+-------+-------+-------+-------+
-#> | versicolor | 50  | 5.94  | 0.52  | 2.77  | 0.31  |
-#> +------------+-----+-------+-------+-------+-------+
-#> | virginica  | 50  | 6.59  | 0.64  | 2.97  | 0.32  |
-#> +------------+-----+-------+-------+-------+-------+
-#> | All        | 150 | 5.84  | 0.83  | 3.06  | 0.44  |
-#> +------------+-----+-------+-------+-------+-------+ 
+
+    
+      // The table is complete without scripts. Only adapt rules to live theme changes.
+      if (window.TinyTableRules) {
+        window.TinyTableRules.tables.add("tinytable_64xuprlnpew52u11iayr");
+        window.addEventListener("load", window.TinyTableRules.watch, { once: true });
+      }
+    
+
+    #tinytable_64xuprlnpew52u11iayr td.tinytable_css_1, #tinytable_64xuprlnpew52u11iayr th.tinytable_css_1 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.03em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center }
+    #tinytable_64xuprlnpew52u11iayr td.tinytable_css_2, #tinytable_64xuprlnpew52u11iayr th.tinytable_css_2 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.03em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 3%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center }
+    #tinytable_64xuprlnpew52u11iayr td.tinytable_css_3, #tinytable_64xuprlnpew52u11iayr th.tinytable_css_3 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.03em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 3%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center }
+    #tinytable_64xuprlnpew52u11iayr td.tt-s4, #tinytable_64xuprlnpew52u11iayr th.tt-s4 { position: relative; background-color: var(--tt-striped-bg, rgba(128, 128, 128, .14)) }
+    #tinytable_64xuprlnpew52u11iayr td.tt-s5, #tinytable_64xuprlnpew52u11iayr th.tt-s5 { position: relative; color: white; background-color: #008080; --tt-line-color: var(--tt-print-line, white) }
+    #tinytable_64xuprlnpew52u11iayr td.tt-s6, #tinytable_64xuprlnpew52u11iayr th.tt-s6 { position: relative; text-align: center }
+    
+
+      
+
+
+ 
 ```
