@@ -1,3 +1,7 @@
+# tables 0.9.36
+
+- Fixed typo in `knitrTables` vignette.
+
 # tables 0.9.35
 
 - The vignettes no longer use the LaTeX tabu package.

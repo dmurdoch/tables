@@ -1,4 +1,4 @@
-# tables 0.9.35
+# tables 0.9.36
 
-This is a small release to remove the dependence on the
-LaTeX tabu package, on request from CRAN.
+This fixes a typo in the `knitrTables` vignette that was causing
+LaTeX to fail, on request from CRAN.
